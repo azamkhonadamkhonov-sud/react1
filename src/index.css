@@ -1,0 +1,124 @@
+ .h{
+    display: flex;
+    width: 85%;
+    margin: 20px auto;
+    align-items: center;
+    justify-content: space-between;
+    button{
+        background-color: white;
+        font-size: 16px;
+        padding: 5px 10px;
+    }
+ }
+ .main{
+    width: 85%;
+    margin: 30px auto;
+ }
+ .hp{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    p{
+        font-size: 20px;
+    }
+ }
+ .m1{
+    text-align: center;
+    margin-top: 100px;
+    h1{
+        font-size: 50px;
+    }
+ }
+ .m2{
+    display: flex;
+    width: 90%;
+    margin: 30px auto;
+    align-items: center;
+    justify-content: space-between;
+    h1{
+        font-size: 40px;
+    }
+    p{
+        font-size: 20px;
+        width: 420px;
+    }
+ }
+ .m3{
+    display: flex;
+    width: 90%;
+    margin: 30px auto;
+    justify-content: space-between;
+    align-items: center;
+ }
+ .m4{
+    width: 23%;
+    padding: 50px;
+    text-align: center;
+    border: 1px solid;
+    h1{
+        font-size: 25px;
+    }
+    p{
+        font-size: 20px;
+    }
+ }
+ .mm{
+    text-align: center;
+ }
+ .btn{
+    width: 90%;
+    margin: 30px auto;
+    font-size: 20px;
+    padding: 10px 15px;
+    border: none;
+    background-color: lightgray;
+ }
+ .m5{
+    text-align: center;
+    margin: 120px auto;
+ }
+.foo{
+    width: 90%;
+    margin: 50px auto;
+    background: #2A514C;
+}
+.f1{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    align-items: center;
+    padding-bottom: 50px;
+    border-bottom: 1px solid grey;
+    padding-top: 20px;
+    p{
+        color: white;
+    }
+}
+.f2{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    width: 90%;
+    margin: 30px auto;
+    border-bottom: 1px solid grey;
+}
+.f3{
+    h1{
+        font-size: 20px;
+        padding-bottom: 16px;
+        color: #EBFA9E;
+    }
+    p{
+       font-size: 20px;
+        padding-bottom: 16px;    
+        color: white;
+    }
+}
+.pp{
+    color: #EBFA9E;
+}
+.pl{
+    color: white;
+    padding: 10px;
+}
